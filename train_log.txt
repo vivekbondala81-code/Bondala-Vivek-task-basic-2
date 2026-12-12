@@ -1,0 +1,35 @@
+Epoch 1/8
+9/9 - 1s - 79ms/step - accuracy: 0.5000 - loss: 0.6967 - val_accuracy: 0.5000 - val_loss: 0.6915
+Epoch 2/8
+9/9 - 1s - 71ms/step - accuracy: 0.5143 - loss: 0.6917 - val_accuracy: 0.5000 - val_loss: 0.6868
+Epoch 3/8
+9/9 - 1s - 67ms/step - accuracy: 0.5571 - loss: 0.6873 - val_accuracy: 0.5000 - val_loss: 0.6782
+Epoch 4/8
+9/9 - 1s - 69ms/step - accuracy: 0.6071 - loss: 0.6788 - val_accuracy: 1.0000 - val_loss: 0.6656
+Epoch 5/8
+9/9 - 1s - 72ms/step - accuracy: 0.7429 - loss: 0.6535 - val_accuracy: 0.5333 - val_loss: 0.6289
+Epoch 6/8
+9/9 - 1s - 69ms/step - accuracy: 0.7500 - loss: 0.6188 - val_accuracy: 0.7000 - val_loss: 0.5664
+Epoch 7/8
+9/9 - 1s - 67ms/step - accuracy: 0.8714 - loss: 0.5583 - val_accuracy: 0.9333 - val_loss: 0.4689
+Epoch 8/8
+9/9 - 1s - 68ms/step - accuracy: 0.9857 - loss: 0.4094 - val_accuracy: 0.9333 - val_loss: 0.3346
+{
+  "epochs": 8,
+  "parameters": 27809,
+  "correct": 30,
+  "mode": "synthetic illustration smoke test",
+  "backend": "torch",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "train": 140,
+  "validation": 30,
+  "test": 30,
+  "cleaning": {
+    "raw": 202,
+    "invalid": 1,
+    "duplicates": 1,
+    "conflicting": 0,
+    "clean": 200
+  }
+}

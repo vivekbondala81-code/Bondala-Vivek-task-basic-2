@@ -1,0 +1,19 @@
+{
+  "epochs": 8,
+  "parameters": 27809,
+  "correct": 30,
+  "mode": "synthetic illustration smoke test",
+  "backend": "torch",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "train": 140,
+  "validation": 30,
+  "test": 30,
+  "cleaning": {
+    "raw": 202,
+    "invalid": 1,
+    "duplicates": 1,
+    "conflicting": 0,
+    "clean": 200
+  }
+}
